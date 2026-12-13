@@ -32,7 +32,7 @@ $escape = static fn ($value) => htmlspecialchars((string) $value, ENT_QUOTES, 'U
     <header class="hero hero--small">
       <div class="container">
         <div class="brand-row">
-          <span class="brand-mark" aria-hidden="true">RM</span>
+          <img class="club-mark" src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" alt="Real Madrid logo" />
           <div>
             <div class="club-name">Real Madrid C.F.</div>
             <div class="club-season">Seizoen 2025/26</div>

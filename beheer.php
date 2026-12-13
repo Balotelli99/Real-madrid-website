@@ -26,7 +26,7 @@ $playersJson = json_encode($players, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS
     <header class="hero hero--small">
       <div class="container">
         <div class="brand-row">
-          <a class="brand-mark" href="index.php" aria-label="Terug naar de selectie">RM</a>
+          <a href="index.php" aria-label="Terug naar de selectie"><img class="club-mark" src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" alt="Real Madrid logo" /></a>
           <div>
             <div class="club-name">Real Madrid C.F.</div>
             <div class="club-season">Spelers beheren</div>

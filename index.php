@@ -51,7 +51,7 @@ $playersJson = json_encode($players, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS
     <header class="hero">
       <div class="container">
         <div class="brand-row">
-          <img class="club-mark" src="https://upload.wikimedia.org/wikipedia/en/5/5c/Real_Madrid_CF_logo.svg" alt="Real Madrid logo" />
+          <img class="club-mark" src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" alt="Real Madrid logo" />
           <div>
             <div class="club-name">Real Madrid C.F.</div>
             <div class="club-season">Seizoen 2025/26</div>
